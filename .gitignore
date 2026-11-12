@@ -1,0 +1,40 @@
+
+# ==========================================
+# LTspice - Generated Simulation Files
+# ==========================================
+
+# Raw waveform simulation data
+*.raw
+*.op.raw
+
+# Simulation logs and generated netlists
+*.log
+*.net
+
+# Other generated analysis data
+*.fft
+*.db
+
+# ==========================================
+# Temporary and Backup Files
+# ==========================================
+
+*.bak
+*.tmp
+*.asc~
+
+# ==========================================
+# Windows
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Python (for calculation scripts)
+# ==========================================
+
+__pycache__/
+*.pyc
+.venv/
+
