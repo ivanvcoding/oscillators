@@ -1,0 +1,45 @@
+Oscillators are fkn sick.
+
+They require positive feedback and the way they oscillate is due to the fact that they
+hit the saturation voltage which puts them in cutoff/saturation mode. As a result the gain 
+drops and the stored energy in the passive components gets released and as a result sends
+a signal in the opposite direction thus restarting the op amp, only this time in the negative
+direction. 
+
+What if you built a radio transmitter using an arduino pin. It has internal pull up resistance and capacitance. We'd
+have to find an inductor but it'd be possible. Can pick it up the same way we picked up a the voices
+in the AM radio. 
+
+Or you can create an am and fm radio. Compare the two when it comes to noise. And see if one has better
+fidelity.
+
+Then you should create oscillators/synthesizers. Then you should try to broadcast this message through the
+radios using amplifer. 
+
+Then you should build an ADC to use dsp techniques on the signal to clean it up and then output it via a 
+DAC. See how that looks and feels. Maybe build both.
+
+This would look great for an electronics resume. As well as showing that you have good coding skills, understand 
+communicatin theory, have a grasp on the RF fundamentals and know how to account for real world tolerances.
+
+
+Okay wait this is so cool. You can go from simulation to breadboard to perfboard to pcb. 
+
+And the cool thing about the pcb is you can put x number of circuits on there and then order 5 of them.
+All of a sudden, you'll have 5 copies of each circuit and can change them around with components or 
+in case they break. 
+
+You can create a video where you dive into the workings of a synthesizer. How its broken up into four parts
+which include the voltage controlled oscillator (1v per octave usually), the low pass filter which gets rid of
+higher order harmonics, the volume control section and finally the modulation sources.
+
+The most interesting part is the modulation sources since this determines how your output is actually out
+putted. It contains the attack , decay, sustain, and release. 
+
+Attack - How long it takes sound/filter to go from 0 to max pitch
+Decay - How long it takes to drop down to a steady level (Like ringing?)
+Sustain - The steady volume or brightness level while you hold the key down
+Release - How long the sound fades out after you let go of the key
+
+If you can make this work then you can hook up the electronics to a display/microcontroller to monitor
+the system. It'll be more embedded systems and electronics to show off. 
